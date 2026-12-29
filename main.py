@@ -32,7 +32,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--fast", type=int, default=20, help="fast SMA period")
     parser.add_argument("--slow", type=int, default=50, help="slow SMA period")
     parser.add_argument("--capital", type=float, default=100_000.0, help="capital per stock (USD)")
-    parser.add_argument("--cost", type=float, default=0.001, help="cost per trade (0.001 = 0.1%)")
+    parser.add_argument("--cost", type=float, default=0.001, help="cost per trade (0.001 = 0.1 percent)")
     parser.add_argument("--risk-free", type=float, default=0.04, help="annual risk-free rate")
     # Bonus B2: second strategy.
     parser.add_argument(
